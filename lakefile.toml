@@ -1,0 +1,10 @@
+name = "eff"
+version = "0.1.0"
+defaultTargets = ["eff"]
+
+[[lean_lib]]
+name = "Eff"
+
+[[lean_exe]]
+name = "eff"
+root = "Main"
